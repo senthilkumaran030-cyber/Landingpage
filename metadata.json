@@ -1,0 +1,6 @@
+{
+  "name": "DODGE CHALLENGER | Unleash Pure Muscle Power",
+  "description": "High-octane Dodge Challenger SRT landing page featuring interactive drive mode telemetry, HEMI Orange gallery showcase, model comparison, and VIP test drive booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
